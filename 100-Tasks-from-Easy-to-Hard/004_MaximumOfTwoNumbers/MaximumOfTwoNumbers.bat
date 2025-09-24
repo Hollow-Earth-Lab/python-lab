@@ -1,0 +1,3 @@
+@ python MaximumOfTwoNumbers.py
+
+@ pause

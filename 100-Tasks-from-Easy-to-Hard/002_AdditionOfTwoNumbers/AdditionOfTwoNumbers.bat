@@ -1,0 +1,3 @@
+@ python AdditionOfTwoNumbers.py
+
+@ pause
